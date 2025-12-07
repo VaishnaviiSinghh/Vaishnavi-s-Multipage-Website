@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Web Quiz — Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap page">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="btn" href="index.html">🔐 Login</a>
+      <a class="btn" href="about.html">ℹ️ About</a>
+      <a class="btn" href="quiz.html" id="quizLink">🎯 Quiz</a>
+      <a class="btn" href="result.html">📊 Results</a>
+      <button class="btn" id="logoutBtn" style="display:none">🚪 Logout</button>
+    </nav>
+
+    <h1>💻 Web Quiz</h1>
+    <img src="https://media.makeameme.org/created/its-quiz-time-bd7caee97e.jpg" alt="Quiz" class="hero-img">
+
+    <div id="qcount" class="qcount">Question 1 of 5</div>
+    <h2 id="qtext">Loading...</h2>
+    <div id="opts" aria-live="polite"></div>
+
+    <div style="text-align:center;margin-top:20px">
+      <button id="nextBtn" class="btn" style="display:none">Next ➡️</button>
+      <button id="submitBtn" class="btn" style="display:none">Submit 🎉</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
